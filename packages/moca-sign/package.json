@@ -17,7 +17,7 @@
     "@openmoca/moca-core": "^0.7.0",
     "adm-zip": "^0.6.0",
     "commander": "^12.1.0",
-    "sigstore": "^5.0.1"
+    "sigstore": "^5.0.3"
   },
   "publishConfig": {
     "access": "public"
